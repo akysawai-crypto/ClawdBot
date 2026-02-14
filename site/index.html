@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Adventure Academy — Cars Level</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="hero">
+    <img src="assets/rocket.png" alt="rocket" class="mascot">
+    <h1>Adventure Academy</h1>
+    <p class="tag">Cars — Level 1</p>
+  </header>
+  <main class="card" id="card">
+    <div id="questionCount" class="count">Question 1 / 5</div>
+    <div id="question" class="question">What do rockets use to go UP?</div>
+    <div class="answers">
+      <button class="ans" data-choice="A">A) 🍕 Pizza power</button>
+      <button class="ans" data-choice="B">B) 🔥 Fuel</button>
+      <button class="ans" data-choice="C">C) 🛞 Wheels</button>
+      <button class="ans" data-choice="D">D) 🧊 Ice</button>
+    </div>
+    <div id="feedback" class="feedback"></div>
+  </main>
+  <footer class="footer">Score: <span id="score">0</span> • <button id="restart">Play Again</button></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
